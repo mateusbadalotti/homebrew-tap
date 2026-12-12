@@ -1,6 +1,6 @@
 cask "audio-priority" do
-  version "2.5.2"
-  sha256 "c68f65403d05d69e13dbe2332ce00f0b810ee2899cb908c670901e709b916bc2"
+  version "2.6.0"
+  sha256 "260e6b3a16a3dfeb5469ff5c15f4278f15aa5a2d82fdc9914b6034a0fd69c69c"
 
   url "https://github.com/mateusbadalotti/audio-priority/releases/download/v#{version}/AudioPriority.zip"
   name "Audio Priority"
